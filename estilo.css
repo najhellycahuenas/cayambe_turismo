@@ -1,0 +1,869 @@
+/*estilos de la pagina de inicio el index*/
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1589560654790-cd1d2a012fa9?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--blanco);
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 20px;
+    animation: fadeInUp 1s ease;
+}
+
+.hero-content h1 {
+    font-size: 58px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    font-size: 24px;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    animation: fadeInUp 1s ease 0.2s both;
+}
+
+.hero-content .btn {
+    animation: fadeInUp 1s ease 0.4s both;
+}
+
+/* Sección de Introducción */
+.intro {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 40px 20px;
+    text-align: center;
+    background-color: var(--blanco);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.intro p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+.dato-curioso {
+    background: linear-gradient(135deg, var(--crema), #fff);
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 8px solid var(--sol);
+    margin-top: 30px;
+    font-style: italic;
+    font-size: 20px;
+    color: var(--verde-páramo);
+    font-weight: 500;
+}
+/*para celulares*/
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 36px;
+    }
+    .hero-content p {
+        font-size: 18px;
+    }
+}/* para toda la pagina colores*/
+:root {
+    /* Colores temáticos Cayambe */
+    --verde-páramo: #2d5a27;    /* Verde de los páramos */
+    --azul-laguna: #3a7ca5;      /* Azul de las lagunas */
+    --tierra: #8b5a2b;           /* Marrón de la tierra */
+    --sol: #f4c542;              /* Amarillo del sol */
+    --crema: #f3ead8;            /* Crema de las vasijas */
+    --texto-oscuro: #1e321e;     /* Verde oscuro para textos */
+    --blanco: #ffffff;
+    --gris-claro: #f5f5f5;
+    --gris-texto: #666666;
+}
+
+/* lo que va tener todas las secciones espacio entre otros*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--crema);
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+}
+
+/* barra de navegacion*/
+header {
+    background-color: var(--verde-páramo);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--sol), var(--tierra));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+    font-size: 24px;
+    color: var(--blanco);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.logo-text {
+    color: var(--blanco);
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo-text span {
+    color: var(--sol);
+    font-size: 14px;
+    display: block;
+    font-weight: 400;
+}
+
+/* Menú de navegación */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    background-color: var(--sol);
+    color: var(--verde-páramo);
+}
+
+nav ul li a.activo {
+    background-color: var(--blanco);
+    color: var(--verde-páramo);
+}
+
+/* botones interactivos*/
+.btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: var(--sol);
+    color: var(--texto-oscuro);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: transparent;
+    border-color: var(--blanco);
+    color: var(--blanco);
+    transform: translateY(-3px);
+}
+
+.btn-pequeno {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: var(--azul-laguna);
+    color: var(--blanco);
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-pequeno:hover {
+    background-color: var(--verde-páramo);
+    transform: translateY(-2px);
+}
+
+/* tarjetas*/
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: var(--blanco);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-img {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.card-img::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    font-size: 24px;
+    color: var(--verde-páramo);
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: var(--gris-texto);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* TÍTULOS DE SECCIÓN  */
+.titulo-seccion {
+    font-size: 42px;
+    color: var(--verde-páramo);
+    text-align: center;
+    margin: 40px 0 20px;
+    position: relative;
+}
+
+.titulo-seccion::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, var(--sol), var(--azul-laguna));
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+/* PIE DE PÁGINA*/
+footer {
+    background-color: var(--texto-oscuro);
+    color: var(--blanco);
+    padding: 60px 0 20px;
+    margin-top: 80px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.footer-logo h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: var(--sol);
+}
+
+.footer-logo p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.footer-links h4,
+.footer-social h4,
+.footer-newsletter h4 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: var(--sol);
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: var(--sol);
+    padding-left: 5px;
+}
+
+/* Redes sociales */
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #3a4a3a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: var(--sol);
+    transform: translateY(-3px);
+    color: var(--texto-oscuro);
+}
+.copyright {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #3a4a3a;
+    color: #aaa;
+}
+
+/* ANIMACIONES */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    .titulo-seccion {
+        font-size: 32px;
+    }
+    
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .social-icons {
+        justify-content: center;
+    }
+}
+   /* ESTILOS EXCLUSIVOS DE LA PÁGINA DE ATRACTIVOS */
+        
+   .banner-atractivos {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+    url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--blanco);
+}
+
+.banner-atractivos h1 {
+    font-size: 48px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    animation: fadeIn 1s ease;
+}
+
+.banner-atractivos p {
+    font-size: 20px;
+    margin-top: 10px;
+    animation: fadeIn 1s ease 0.3s both;
+}
+
+.categoria {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.categoria h2 {
+    font-size: 36px;
+    color: var(--verde-páramo);
+    margin-bottom: 30px;
+    padding-left: 20px;
+    border-left: 8px solid var(--sol);
+}
+
+.categoria-natural {
+    background-color: #e8f4e8;
+    padding: 40px 0;
+}
+
+.categoria-cultural {
+    background-color: #fdf5e6;
+    padding: 40px 0;
+}
+
+.categoria-gastronomica {
+    background-color: #fff0e0;
+    padding: 40px 0;
+}
+
+@media (max-width: 768px) {
+    .banner-atractivos h1 {
+        font-size: 32px;
+    }
+    .banner-atractivos p {
+        font-size: 16px;
+    }
+    .categoria h2 {
+        font-size: 28px;
+    }
+}
+ /* ESTILOS EXCLUSIVOS DE LA PÁGINA VISIÓN Y MISIÓN */
+        
+ .page-banner {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--blanco);
+}
+
+.page-banner h1 {
+    font-size: 48px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    animation: fadeIn 1s ease;
+}
+
+/* Contenedor principal */
+.contenedor-vision-mision {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* Tarjetas especiales para visión y misión */
+.tarjeta-valor {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin: 50px 0;
+}
+
+.tarjeta {
+    background: var(--blanco);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.tarjeta:hover {
+    transform: translateY(-10px);
+}
+
+.tarjeta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: linear-gradient(90deg, var(--sol), var(--azul-laguna));
+}
+
+.tarjeta h2 {
+    font-size: 36px;
+    color: var(--verde-páramo);
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tarjeta p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.icono-grande {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+/* Valores */
+.valores {
+    margin-top: 80px;
+}
+
+.valores h2 {
+    font-size: 42px;
+    color: var(--verde-páramo);
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.grid-valores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.valor-item {
+    text-align: center;
+    padding: 30px;
+    background: var(--blanco);
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+.valor-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.valor-icono {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.valor-item h3 {
+    font-size: 24px;
+    color: var(--verde-páramo);
+    margin-bottom: 15px;
+}
+
+.valor-item p {
+    color: var(--gris-texto);
+    line-height: 1.6;
+}
+
+/* Cita */
+.cita {
+    text-align: center;
+    font-size: 24px;
+    font-style: italic;
+    color: var(--verde-páramo);
+    max-width: 800px;
+    margin: 60px auto 0;
+    padding: 40px;
+    background: linear-gradient(135deg, var(--crema), var(--blanco));
+    border-radius: 30px;
+    border-left: 8px solid var(--sol);
+    border-right: 8px solid var(--azul-laguna);
+}
+
+.cita-author {
+    margin-top: 20px;
+    font-size: 18px;
+    color: var(--tierra);
+    font-style: normal;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .tarjeta-valor {
+        grid-template-columns: 1fr;
+    }
+    .page-banner h1 {
+        font-size: 32px;
+    }
+}
+/* ESTILOS EXCLUSIVOS DE LA PÁGINA DE CONTACTO */
+        
+.banner-contacto {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1590602847861-f357a9332bbc?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--blanco);
+}
+
+.banner-contacto h1 {
+    font-size: 48px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+/* Contenedor principal */
+.contenedor-contacto {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+/* Información de contacto */
+.info-contacto {
+    background: var(--blanco);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.info-contacto h2 {
+    font-size: 32px;
+    color: var(--verde-páramo);
+    margin-bottom: 30px;
+    border-left: 8px solid var(--sol);
+    padding-left: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.info-icono {
+    width: 50px;
+    height: 50px;
+    background: var(--crema);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: var(--verde-páramo);
+}
+
+.info-texto h3 {
+    font-size: 20px;
+    color: var(--verde-páramo);
+    margin-bottom: 5px;
+}
+
+.info-texto p {
+    color: var(--gris-texto);
+    line-height: 1.6;
+}
+
+/* Redes sociales destacadas */
+.redes-destacadas {
+    margin-top: 40px;
+}
+
+.redes-destacadas h3 {
+    font-size: 24px;
+    color: var(--verde-páramo);
+    margin-bottom: 20px;
+}
+
+.redes-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.red-social-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: var(--crema);
+    border-radius: 15px;
+    text-decoration: none;
+    color: var(--texto-oscuro);
+    transition: all 0.3s ease;
+}
+
+.red-social-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.red-social-card.facebook:hover { background: #3b5998; color: white; }
+.red-social-card.instagram:hover { background: #e1306c; color: white; }
+.red-social-card.twitter:hover { background: #1da1f2; color: white; }
+.red-social-card.youtube:hover { background: #ff0000; color: white; }
+
+.red-icono {
+    font-size: 28px;
+}
+
+.red-nombre {
+    font-weight: 600;
+}
+
+/* Formulario de contacto */
+.formulario-contacto {
+    background: var(--blanco);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.formulario-contacto h2 {
+    font-size: 32px;
+    color: var(--verde-páramo);
+    margin-bottom: 30px;
+    border-left: 8px solid var(--sol);
+    padding-left: 20px;
+}
+
+.campo-formulario {
+    margin-bottom: 25px;
+}
+
+.campo-formulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--verde-páramo);
+}
+
+.campo-formulario input,
+.campo-formulario textarea,
+.campo-formulario select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.campo-formulario input:focus,
+.campo-formulario textarea:focus,
+.campo-formulario select:focus {
+    outline: none;
+    border-color: var(--sol);
+    box-shadow: 0 0 0 3px rgba(244, 197, 66, 0.2);
+}
+
+.campo-formulario textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.btn-enviar {
+    background: var(--verde-páramo);
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.btn-enviar:hover {
+    background: var(--sol);
+    color: var(--texto-oscuro);
+    transform: translateY(-3px);
+}
+
+/* Mapa */
+.mapa {
+    grid-column: 1 / -1;
+    margin-top: 40px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .contenedor-contacto {
+        grid-template-columns: 1fr;
+    }
+    .banner-contacto h1 {
+        font-size: 32px;
+    }
+    .redes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
